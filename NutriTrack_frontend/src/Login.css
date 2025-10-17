@@ -1,0 +1,60 @@
+/* Login Page */
+.login-container {
+  width: 350px;
+  height: 270px;
+  padding: 20px;
+  margin: 80px auto;
+  background: white;
+  border-radius: 30px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+}
+
+.login-container:hover {
+  transform: scale(1.05);
+}
+input {
+  width: 90%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  font-size: 16px;
+  transition: 0.3s;
+  outline: none;
+}
+
+input:focus {
+  border-color: #81c784;
+  box-shadow: 0 0 8px rgba(129, 199, 132, 0.8);
+}
+
+.Login_submit {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  color: white;
+  background: linear-gradient(135deg, #81c784, #aed581);
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+.Login_submit:hover {
+  background: linear-gradient(135deg, #66bb6a, #81c784);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.success {
+  color: green;
+  font-size: 14px;
+  margin-top: 10px;
+}

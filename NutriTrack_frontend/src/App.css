@@ -1,0 +1,93 @@
+/* General Layout */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #A9BDB1;  /* Sage Green */
+    color: #333;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+/* Main Container */
+.container {
+    min-height: 100vh;
+    width: 100%;
+    background-image: url('./assets/background2.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px;
+    transition: all 0.5s;
+}
+
+/* Divider Styling */
+.divider, .divider2 {
+    height: 3px;
+    background: #c8e6c9;
+    margin: 30px 0;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.divider:hover, .divider2:hover {
+    background: #81c784;
+}
+
+/* Button Styling */
+button {
+    background: #5C7A99;  /* Muted Blue */
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+button:hover {
+    background: #4A6580;
+    transform: translateY(-3px);
+}
+
+/* Inputs */
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    font-size: 16px;
+    transition: 0.3s;
+    outline: none;
+}
+
+input:focus {
+    border-color: #81c784;
+    box-shadow: 0 0 8px rgba(129, 199, 132, 0.8);
+}
+
+/* Error and Success Messages */
+.error {
+    color: red;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.success {
+    color: green;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,41 @@
+/* Common Layout Styling */
+.layout {
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-image: url('./assets/background2.webp'); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+  }
+  
+  .content-container {
+    flex: 1;
+    padding: 40px;
+  }
+  
+  h1, h2, h3 {
+    color: #5C7A99;
+  }
+  
+  button {
+    padding: 12px 24px;
+    background: #5C7A99;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    background: #4A6580;
+  }
+  
+  input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  

@@ -1,0 +1,126 @@
+/* Overall Container Styling */
+.about-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    color: #5C7A99;   /* Muted Blue */
+    line-height: 1.6;
+    background-image: url('./assets/NutriTrack_logo3.webp'); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Header Styling */
+  h1 {
+    font-size: 42px;
+    text-align: center;
+    color: #87A8A4;  /* Soft Teal */
+    margin-bottom: 30px;
+  }
+  
+  /* Section Styling */
+  .section {
+    margin-bottom: 40px;
+    padding: 25px;
+    background: #E0E0E0;  /* Light Gray */
+    border-left: 6px solid #4f7d61;  /* Sage Green */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    transition: all 0.3s ease;
+  }
+  
+  .section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  }
+  
+  /* Highlight Styling */
+  .highlight {
+    color: #ac8f7f;  /* Pale Peach */
+    font-weight: bold;
+  }
+  
+  /* List Styling */
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  ul li {
+    margin: 15px 0;
+    font-size: 18px;
+    color: #5C7A99;  /* Muted Blue */
+  }
+  
+  ul li strong {
+    color: #A9BDB1;  /* Sage Green */
+  }
+  
+  /* Contact Section Styling */
+  .contact {
+    text-align: center;
+    padding: 30px;
+    background: #87A8A4;  /* Soft Teal */
+    color: white;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  .contact h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+  }
+  
+  .contact p {
+    font-size: 20px;
+    margin: 10px 0;
+    color: #F4D2C0;  /* Pale Peach */
+  }
+  
+  /* Button Styling */
+  button {
+    display: inline-block;
+    padding: 12px 30px;
+    font-size: 18px;
+    color: white;
+    background: #5C7A99;  /* Muted Blue */
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background 0.3s;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  button:hover {
+    background: #87A8A4;  /* Soft Teal */
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .about-container {
+      padding: 20px;
+    }
+  
+    h1 {
+      font-size: 34px;
+    }
+  
+    .section {
+      padding: 20px;
+    }
+  
+    .contact h2, .contact p {
+      font-size: 22px;
+    }
+  
+    button {
+      width: 100%;
+      padding: 15px;
+      font-size: 20px;
+    }
+  }
+  
